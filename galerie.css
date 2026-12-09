@@ -142,9 +142,13 @@ p {
 
 h2 {
     text-indent: 0.5em;
-    color: #1D4E89;
+    /*color: #007FFF;*/
+    color: #2A7B9B;
     margin-left: 2vw;
+    background-clip: initial;
+    -webkit-text-stroke: 0.5px #3f7b93;
 }
+
 details {
     color: #1D4E89;
     padding: 0.5em;

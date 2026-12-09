@@ -1,4 +1,5 @@
 .header {
+    margin: 1%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -11,6 +12,7 @@
     color: transparent;
     background-clip: text;
     font-size: 36px;
+    width: max-content;
     text-align: center;
     margin: 1%;
     padding: 1%;
@@ -23,6 +25,21 @@
     margin-right: 5px;
     object-fit: contain;
     flex-shrink: 0;
+}
+
+.one h1 {
+  text-align: center;
+  text-transform: uppercase;
+  padding-bottom: 5px;
+}
+
+.one h1:after {
+  width: 60px;
+  height: 2px;
+  display: block;
+  content: "";
+  position: relative;
+  background-image: linear-gradient(90deg, #FFDE21 , #FF8E72 , #FF8DA1);
 }
 
 body {
@@ -129,9 +146,11 @@ p {
 
 h2 {
     text-indent: 0.5em;
-    color: #1D4E89;
+    /*color: #007FFF;*/
+    color: #2A7B9B;
     margin-left: 2vw;
     background-clip: initial;
+    -webkit-text-stroke: 0.5px #3f7b93;
 }
 
 .link {
