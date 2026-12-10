@@ -134,7 +134,10 @@ figure {
 }
 
 details {
-  max-width: 100%;
+  width: 100vw;
+  max-width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  padding-inline: max(1rem, calc((100vw - 72rem) / 2 + 1rem));
 }
 
 summary {
@@ -182,7 +185,7 @@ footer {
   }
 
   details {
-    padding: 0.625rem;
+    padding: 0.625rem max(0.625rem, calc((100vw - 72rem) / 2 + 1rem));
   }
 
   .lien_retour {
