@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500&display=swap');
+            body::before {
+                content: "";
+                position: fixed;
+                inset: 0;
+                z-index: -1;
+                background-image: url("images/carrousel_geocy_2_upsacale.jpeg");
+                background-size: cover;
+                background-position: center top;
+                background-repeat: no-repeat;
+            }
+        </style>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Projets CMI</title>
+        <link rel="icon" type="image/png" href="images/logo_asso.png">
+        <link rel="stylesheet" href="projet_CMI.css">
+    </head>
+    <body>
+        <header>
+            <h1 class="retro">Projets des étudiants en Cursus Master Ingénieurie CMI</h1>
+        </header>
+        <main>
+            <section>
+                <h2>Nos photos</h2>
+                <p>Découvrez les photos de nos activités, projets et événements passés. Nous partageons ici les moments forts de notre association.</p>
+            </section>
+            <details>
+                <summary><h2>Projet CMI de L1 pendant l'année universitaire 2024/2025.</h2></summary>
+                <div class="gallery-images">
+                    <figure>
+                        <img src="images/photo_cmi_mathis_1.png" alt="image_mathis_1">
+                        <figcaption></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/photo_cmi_mathis_3.png" alt="image_mathis_3">
+                        <figcaption></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/photo_cmi_mathis_2.png" alt="image_mathis_2">
+                        <figcaption></figcaption>
+                    </figure>
+                </div>
+                <p class='titre'>Projet CMI : reconstruction d'une cuve pour un TP simulation de nappe phréatique.</p>
+                <br>
+                <div class="gallery-images">
+                    <figure>
+                        <img src="images/photo_cmi_lise_1.png" alt="image_lise_1">
+                        <figcaption></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/photo_cmi_lise_2.png" alt="image_lise_2">
+                        <figcaption></figcaption>
+                    </figure>
+                </div>
+                <br>
+                <div class="gallery-images">
+                    <figure>
+                        <img src="images/photo_cmi_lise_3.png" alt="image_lise_3">
+                        <figcaption></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/photo_cmi_lise_4.png" alt="image_lise_4">
+                        <figcaption></figcaption>
+                    </figure>
+                </div>
+                <p class='titre'>Projet CMI : réalisation d'une maquette en plâtre de la topographie et géologie du Vexin.</p>
+            </details>
+            <details>
+            <summary><h2>Projet CMI de L2 pendant l'année universitaire 2025/2026.</h2></summary>
+                <div class="gallery-images_poster">
+                    <figure>
+                        <img src="images/Geothermie_CMI_poster.png" alt="image_poster">
+                    </figure>
+                </div>
+                <p class='titre'>Projet CMI : reconstruction d'une cuve pour un TP simulation de nappe phréatique.</p>
+            </details>
+            <nav class='lien_retour'>
+                <a href="index.html">Retour à la page principale</a>
+            </nav>
+        </main>
+        <footer>
+            <a rel="license" class="link" data-spdx="CC-BY-ND-4.0" href="https://creativecommons.org/licenses/by-nd/4.0/">
+                <img alt="Creative Commons License" src="https://i.creativecommons.org/l/by-nd/4.0/88x31.png">
+            </a>
+            <br>
+            <p>&copy; <span id="annee"></span> GEOCY. Tous droits réservés.</p>
+        </footer>
+        <script>
+            document.getElementById("annee").textContent = new Date().getFullYear();
+        </script>
+    </body>
+</html> 
