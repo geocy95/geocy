@@ -235,7 +235,7 @@ a[rel="license"] img {
   transition: transform 0.3s ease;
 }
 
-/*footer {
+footer {
     text-align: center;
     margin-top: 20px;
     padding: 10px;
@@ -244,4 +244,4 @@ a[rel="license"] img {
     border-top: 5px solid rgba(255, 255, 255, 0.2);
     border-bottom: 5px solid rgba(255, 255, 255, 0.2);
     font-size: 14px;
-}*/
+}
