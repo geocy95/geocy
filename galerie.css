@@ -35,6 +35,16 @@ body {
     gap: 1rem;
 }
 
+.gallery-images_mathis {
+    margin: 1% auto;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1px;
+    overflow-x: auto;
+}
+
 .gallery-images_poster {
     margin: 1% auto;
     display: flex;
@@ -72,6 +82,13 @@ body {
     max-width: 100%;
 }
 
+.gallery-images_mathis figure {
+    margin: 0;
+    flex: 0 0 200px;
+    min-width: 0;
+    max-width: 100%;
+}
+
 .gallery-images_rondes figure {
     margin: 0;
     flex: 0 1 400px;
@@ -83,6 +100,13 @@ body {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: contain;
+}
+
+.gallery-images_mathis img {
+    display: block;
+    width: 100%;
     height: auto;
     object-fit: contain;
 }
