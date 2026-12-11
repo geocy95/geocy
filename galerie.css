@@ -35,7 +35,7 @@ body {
     gap: 1rem;
 }
 
-.gallery-images_mathis {
+/*.gallery-images_mathis {
     margin: 1% auto;
     display: flex;
     flex-wrap: nowrap;
@@ -43,7 +43,7 @@ body {
     justify-content: center;
     gap: 1rem;
     overflow-x: auto;
-}
+}*/
 
 .gallery-images_poster {
     margin: 1% auto;
@@ -82,12 +82,12 @@ body {
     max-width: 100%;
 }
 
-.gallery-images_mathis figure {
+/*.gallery-images_mathis figure {
     margin: 0;
     flex: 0 0 200px;
     min-width: 0;
     max-width: 100%;
-}
+}*/
 
 .gallery-images_rondes figure {
     margin: 0;
@@ -104,12 +104,12 @@ body {
     object-fit: contain;
 }
 
-.gallery-images_mathis img {
+/*.gallery-images_mathis img {
     display: block;
     width: 100%;
     height: auto;
     object-fit: contain;
-}
+}*/
 
 .gallery-images_poster img {
     display: block;
